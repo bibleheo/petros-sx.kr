@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PETROS SX KOREA — 한국이 검수한, 중국 정밀가공의 합리적 선택</title>
+    <meta
+      name="description"
+      content="PETROS SX KOREA는 쑤저우 본사의 핫러너 소모성 부품을 한국 법인이 직접 검수해 공급합니다. 업계 평균 대비 27% 합리적인 단가, 도면 기반 커스텀 견적."
+    />
+
+    <!-- Fonts: Pretendard (KR + Latin) + JetBrains Mono (spec / numbers) -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="sections.css" />
+
+    <!-- React + Babel -->
+    <script
+      src="https://unpkg.com/react@18.3.1/umd/react.development.js"
+      integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js"
+      integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js"
+      integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- i18n content data (regular JS) -->
+    <script src="i18n.js"></script>
+  </head>
+  <body>
+    <template id="__bundler_thumbnail">
+      <svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+        <rect width="240" height="240" fill="#0f1e3a"/>
+        <g transform="translate(72,72)" fill="none" stroke="#ff6a1f" stroke-width="3" stroke-linecap="round">
+          <rect x="0" y="36" width="96" height="24" rx="2"/>
+          <path d="M96 42 L120 48 L96 54 Z" fill="#ff6a1f"/>
+          <line x1="0" y1="20" x2="120" y2="20" stroke="#c7ccd1" stroke-width="1" stroke-dasharray="2 3"/>
+          <line x1="0" y1="76" x2="120" y2="76" stroke="#c7ccd1" stroke-width="1" stroke-dasharray="2 3"/>
+        </g>
+        <text x="120" y="200" text-anchor="middle" fill="#ffffff" font-family="ui-monospace,monospace" font-size="14" letter-spacing="3" font-weight="700">PETROS SX</text>
+        <text x="120" y="218" text-anchor="middle" fill="#ff6a1f" font-family="ui-monospace,monospace" font-size="9" letter-spacing="3">HOT RUNNER PARTS</text>
+      </svg>
+    </template>
+
+    <div id="root"></div>
+
+    <!-- Tweaks panel — must load before app.jsx -->
+    <script type="text/babel" src="tweaks-panel.jsx"></script>
+
+    <!-- Component scripts -->
+    <script type="text/babel" src="components-1.jsx"></script>
+    <script type="text/babel" src="components-2.jsx"></script>
+    <script type="text/babel" src="components-3.jsx"></script>
+
+    <!-- App entrypoint (last) -->
+    <script type="text/babel" src="app.jsx"></script>
+  </body>
+</html>
